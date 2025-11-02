@@ -1,0 +1,42 @@
+/* Grid principal */
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: var(--space-16);
+    padding: var(--space-16);
+}
+
+.header, .footer {
+    grid-column: span 12;
+}
+
+.main {
+    grid-column: span 12;
+}
+
+.sidebar {
+    grid-column: span 12;
+}
+
+/* Flexbox interno */
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-16);
+}
+
+/* Breakpoints */
+@media (min-width: 480px) {}
+@media (min-width: 768px) {
+    .main { grid-column: span 8; }
+    .sidebar { grid-column: span 4; }
+}
+@media (min-width: 992px) {}
+@media (min-width: 1200px) {}
+@media (min-width: 1600px) {}
